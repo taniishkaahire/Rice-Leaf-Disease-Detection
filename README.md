@@ -43,17 +43,8 @@ Images were resized to 128 × 128 pixels.
 ## Model Evaluation
 The models were compared using validation accuracy, confusion matrices and classification reports.
 
-CNN achieved the highest validation accuracy in the latest recorded comparison.
+Random Forest achieved the highest validation accuracy in the latest recorded comparison.
 
 ## Conclusion
-The project demonstrates how machine learning and deep learning can help classify rice leaf diseases from images. CNN showed promising performance, although a larger dataset is needed for more reliable evaluation.
+The project demonstrates how machine learning and deep learning can help classify rice leaf diseases from images. Random Forest showed promising performance, although a larger dataset is needed for more reliable evaluation.
 
-## How to Run
-1. Clone this repository.
-2. Install the required libraries using `pip install -r requirements.txt`.
-3. Download the dataset and update the dataset path in the notebook.
-4. Open the notebook using Jupyter Notebook.
-5. Run all cells.
-
-## Author
-Data Science and Machine Learning Project
